@@ -1,0 +1,102 @@
+      * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "Akt", sans-serif;
+            background-color: #001f3f;
+        }
+
+    .logo-container {
+            display: flex;
+            align-items: center;
+            background-color: #001f3f; 
+            padding: 10px;
+            border-radius: 8px;
+            color: #ffffff; 
+        }
+
+        .icon {
+            background-color: #005f9f;
+            width: 40px;
+            height: 40px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 8px;
+            margin-right: 10px;
+        }
+        
+        .icon::before {
+            content: "≈";
+            font-size: 24px;
+            color: #ffffff; 
+        }
+
+        .logo-container-2 {
+            display: flex;
+            align-items: center;
+            padding: 10px;
+            color: #ffffff;
+        }
+
+        .icon-2 {
+            background-color: #5a3921;
+            width: 40px;
+            height: 40px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 8px;
+            margin-right: 10px;
+        }
+        
+        .icon-2::before {
+            content: "🏋️‍♂️"; 
+            font-size: 24px;
+        }
+
+        .text {
+            font-weight: bold;
+            font-size: 18px;
+        }
+
+        .imagem-1 {
+            width: 100%;
+            height: auto;
+            margin-top: 20px;
+            border-radius: 8px;
+            opacity: 0.9;
+        }
+
+        .imagem-2 {
+            width: 100%;
+            height: auto;
+            margin-top: 20px;
+            border-radius: 8px;
+            opacity: 0.9;
+        }
+
+
+        .logo-nome{
+            background-color: #193166; 
+            width: 60px;
+            height: 60px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 10px; 
+        }
+        
+        .texto-nome {
+            color: #00ffcc; 
+            font-weight: bold;
+            font-size: 24px;
+        }
+
+        h1 {
+            color: #ffffff
+        }
+
+        h3 {
+            color: #ffffff
+        }
